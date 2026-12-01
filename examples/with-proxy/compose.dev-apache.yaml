@@ -1,6 +1,6 @@
 services:
   apache:
-    image: httpd:2.4.69
+    image: httpd:2.4.71
     restart: unless-stopped
     ports:
       - '3030:80'
