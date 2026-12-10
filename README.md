@@ -22,6 +22,10 @@ Using Vite with [middleware mode](https://vitejs.dev/guide/ssr.html#setting-up-t
 
 ![](/docs-image/middleware-mode.svg)
 
+### [HTTP/3 in Middleware Mode](./examples/http3)
+
+Serve modules over HTTP/3 with HTTP/2 fallback and use a secure WebSocket for hot updates on the same port.
+
 ### [Backend Server](https://github.com/sapphi-red/vite-setup-catalogue/tree/main/examples/backend-server)
 
 Using Vite with a backend server. See [Backend Integration Guide | Vite](https://vitejs.dev/guide/backend-integration.html).
