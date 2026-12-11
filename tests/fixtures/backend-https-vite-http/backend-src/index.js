@@ -1,9 +1,6 @@
 import Connect from 'connect'
-import dns from 'dns'
 import fs from 'fs/promises'
 import https from 'https'
-
-dns.setDefaultResultOrder('verbatim')
 
 const connect = Connect()
 

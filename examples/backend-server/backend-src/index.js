@@ -3,9 +3,6 @@ import serveStatic from 'serve-static'
 import fs from 'fs/promises'
 import url from 'url'
 import ejs from 'ejs'
-import dns from 'dns'
-
-dns.setDefaultResultOrder('verbatim')
 
 const isDev = process.env.DEV === '1'
 
