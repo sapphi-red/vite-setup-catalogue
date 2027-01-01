@@ -8,10 +8,10 @@
     "format": "oxfmt .",
     "test-for-ecosystem-ci": "pnpm -F ./tests run test-local-node-modules"
   },
-  "packageManager": "pnpm@10.34.9",
+  "packageManager": "pnpm@10.34.11",
   "devDependencies": {
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
-    "oxlint-tsgolint": "^7.0.2009"
+    "oxfmt": "^0.85.0",
+    "oxlint": "^1.100.0",
+    "oxlint-tsgolint": "^7.1.2000"
   }
 }
